@@ -1,0 +1,35 @@
+{
+  "email": "ffidmail069@gmail.com",
+  "password": "a78bb64c56ce8306e58b848d8f20046e1e1ee9217c43f1bd5150dbc613eade6f",
+  "guilds": [
+    {
+      "guild_id": "3103306924",
+      "clan_id": "3103306924",
+      "count": 4,
+      "region": "BD",
+      "at": 1796896157.971865
+    },
+    {
+      "guild_id": "3103306924",
+      "clan_id": "3103306924",
+      "count": 4,
+      "region": "BD",
+      "at": 1796897099.091059
+    },
+    {
+      "guild_id": "3103306924",
+      "clan_id": "3103306924",
+      "count": 4,
+      "region": "BD",
+      "at": 1796903533.39029
+    },
+    {
+      "guild_id": "3103306924",
+      "clan_id": "3103306924",
+      "count": 4,
+      "region": "BD",
+      "at": 1796965768.7014024
+    }
+  ],
+  "created": 1796896058.3127203
+}
